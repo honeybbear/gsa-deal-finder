@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-11-19T07:33:17.616681+00:00",
+ "fetched_utc": "2026-11-19T20:43:06.413135+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Aircraft and Aircraft Parts",
    "code": "20",
-   "total": 17
+   "total": 14
   },
   {
    "name": "Artifacts, Jewelry and Exotic Collectibles",
@@ -25,12 +25,12 @@
   {
    "name": "Communication Equipment",
    "code": "50",
-   "total": 13
+   "total": 11
   },
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 105
+   "total": 98
   },
   {
    "name": "Construction Equipment",
@@ -40,7 +40,7 @@
   {
    "name": "Electrical and Electronic Equipment and Components",
    "code": "80",
-   "total": 32
+   "total": 22
   },
   {
    "name": "Fire Trucks and Fire Fighting Equipment",
@@ -50,37 +50,37 @@
   {
    "name": "Furniture",
    "code": "100",
-   "total": 98
+   "total": 95
   },
   {
    "name": "Hand Tools & Shop Equipment",
    "code": "105",
-   "total": 11
+   "total": 8
   },
   {
    "name": "Household/Personal",
    "code": "110",
-   "total": 10
+   "total": 6
   },
   {
    "name": "Industrial Machinery",
    "code": "120",
-   "total": 20
+   "total": 11
   },
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 22
+   "total": 19
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
    "code": "150",
-   "total": 125
+   "total": 84
   },
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 66
+   "total": 55
   },
   {
    "name": "Motorcycles & Bicycles",
@@ -90,7 +90,7 @@
   {
    "name": "Office Equipment and Supplies",
    "code": "180",
-   "total": 32
+   "total": 31
   },
   {
    "name": "Photographic Equipment",
@@ -100,13 +100,13 @@
   {
    "name": "Trailers, Tractors and Manufactured Housing",
    "code": "200",
-   "total": 13
+   "total": 9
   },
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 71
+   "total": 68
   }
  ],
- "total_lots": 670
+ "total_lots": 566
 }
