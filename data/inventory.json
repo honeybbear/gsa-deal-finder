@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-11-28T07:56:35.610321+00:00",
+ "fetched_utc": "2026-12-01T02:22:14.646253+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
@@ -25,67 +25,67 @@
   {
    "name": "Communication Equipment",
    "code": "50",
-   "total": 19
+   "total": 24
   },
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 42
+   "total": 67
   },
   {
    "name": "Construction Equipment",
    "code": "70",
-   "total": 7
+   "total": 6
   },
   {
    "name": "Electrical and Electronic Equipment and Components",
    "code": "80",
-   "total": 21
+   "total": 30
   },
   {
    "name": "Fire Trucks and Fire Fighting Equipment",
    "code": "90",
-   "total": 5
+   "total": 6
   },
   {
    "name": "Furniture",
    "code": "100",
-   "total": 74
+   "total": 85
   },
   {
    "name": "Hand Tools & Shop Equipment",
    "code": "105",
-   "total": 4
+   "total": 13
   },
   {
    "name": "Household/Personal",
    "code": "110",
-   "total": 39
+   "total": 32
   },
   {
    "name": "Industrial Machinery",
    "code": "120",
-   "total": 20
+   "total": 25
   },
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 15
+   "total": 35
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
    "code": "150",
-   "total": 80
+   "total": 165
   },
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 48
+   "total": 66
   },
   {
    "name": "Motorcycles & Bicycles",
    "code": "170",
-   "total": 18
+   "total": 17
   },
   {
    "name": "Office Equipment and Supplies",
@@ -95,18 +95,18 @@
   {
    "name": "Photographic Equipment",
    "code": "190",
-   "total": 2
+   "total": 6
   },
   {
    "name": "Trailers, Tractors and Manufactured Housing",
    "code": "200",
-   "total": 21
+   "total": 16
   },
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 86
+   "total": 94
   }
  ],
- "total_lots": 534
+ "total_lots": 720
 }
