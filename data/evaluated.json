@@ -1,10 +1,109 @@
 {
- "generated_utc": "2026-12-01T02:22:14.646253+00:00",
- "evaluated": [],
+ "generated_utc": "2026-12-02T02:48:27.191131+00:00",
+ "evaluated": [
+  {
+   "lot_name": "2020 Chevrolet Silverado",
+   "current_bid": 15530.0,
+   "closing_date": "2026-12-04T17:04:00",
+   "city": "ASHEVILLE",
+   "state": "NC",
+   "sale_number": "11QSCI27059",
+   "lot_number": 21,
+   "auction_id": 384502,
+   "category": "300",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 21",
+   "resale_reference": 10456.0,
+   "resale_confidence": "medium",
+   "resale_sources": [
+    {
+     "title": "2020 Chevrolet Silverado 1500 Price, Value, Depreciation & Reviews ...",
+     "url": "https://www.kbb.com/chevrolet/silverado-1500/2020/"
+    },
+    {
+     "title": "2020 Chevrolet Silverado 1500 Auction Archive \u2014 Final Bids & Sold ...",
+     "url": "https://finalbid.vin/en/chevrolet/silverado-1500/2020"
+    },
+    {
+     "title": "2020 Chevrolet Silverado 1500 Crew Cab LT 4WD Average Price & Estimated ...",
+     "url": "https://www.jdpower.com/cars/2020/chevrolet/silverado-1500/crew-cab-lt-4wd"
+    },
+    {
+     "title": "2020 Chevrolet Silverado 1500: value and price history",
+     "url": "https://badvin.com/catalog/chevrolet/silverado-1500/2020"
+    },
+    {
+     "title": "2020 Chevrolet Silverado Value, Depreciation & Price History",
+     "url": "https://badvin.com/catalog/chevrolet/silverado/2020"
+    },
+    {
+     "title": "2020 Chevrolet Silverado 1500 for Sale - Kelley Blue Book",
+     "url": "https://www.kbb.com/cars-for-sale/all/2020/chevrolet/silverado-1500"
+    }
+   ],
+   "shipping_allowance": 750,
+   "shipping_allowance_kind": "vehicle",
+   "fees_assumed": 0,
+   "fees_note": "GSA lists no buyer's premium; verify on the lot page before bidding.",
+   "total_cost_estimate": 16280.0,
+   "estimated_margin": -5824.0,
+   "estimated_margin_pct": -55.7,
+   "deal": false
+  },
+  {
+   "lot_name": "2023 Chevrolet Trail Boss Crewcab",
+   "current_bid": 26110.0,
+   "closing_date": "2026-12-08T10:14:00",
+   "city": "Tucson",
+   "state": "AZ",
+   "sale_number": "41QSCI27062",
+   "lot_number": 7,
+   "auction_id": 383924,
+   "category": "300",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 41QSCI27062 lot 7",
+   "resale_reference": 18528.0,
+   "resale_confidence": "medium",
+   "resale_sources": [
+    {
+     "title": "Used 2023 Chevrolet Silverado 1500 Crew Cab LT Trail Boss Pickup 4D 5 3 ...",
+     "url": "https://www.kbb.com/chevrolet/silverado-1500-crew-cab/2023/lt-trail-boss-pickup-4d-5-3-4-ft/"
+    },
+    {
+     "title": "Used 2023 Chevrolet Silverado 1500 Crew Cab Custom Trail Boss Pickup 4D ...",
+     "url": "https://www.kbb.com/chevrolet/silverado-1500-crew-cab/2023/custom-trail-boss-pickup-4d-5-3-4-ft/"
+    },
+    {
+     "title": "2023 Chevrolet Silverado 1500 Crew Cab Custom Trail Boss 4WD Average ...",
+     "url": "https://www.jdpower.com/cars/2023/chevrolet/silverado-1500/crew-cab-custom-trail-boss-4wd"
+    },
+    {
+     "title": "2023 Chevrolet Silverado 1500 Crew Cab Custom 4WD Average Price ...",
+     "url": "https://www.jdpower.com/cars/2023/chevrolet/silverado-1500/crew-cab-custom-4wd"
+    },
+    {
+     "title": "Used 2023 Chevrolet Silverado 1500 LT Trail Boss for Sale Near Me",
+     "url": "https://www.autotrader.com/cars-for-sale/2023/chevrolet/silverado-1500/lt-trail-boss"
+    },
+    {
+     "title": "2023 Chevrolet Silverado Custom Trail Boss: $36,741 Avg, 60 Listings ...",
+     "url": "https://usecarscout.com/market/chevrolet/silverado/2023/custom-trail-boss"
+    }
+   ],
+   "shipping_allowance": 750,
+   "shipping_allowance_kind": "vehicle",
+   "fees_assumed": 0,
+   "fees_note": "GSA lists no buyer's premium; verify on the lot page before bidding.",
+   "total_cost_estimate": 26860.0,
+   "estimated_margin": -8332.0,
+   "estimated_margin_pct": -45.0,
+   "deal": false
+  }
+ ],
  "skipped": [
   {
    "lot_name": "2022 GMC Acadia",
-   "current_bid": 13715.0,
+   "current_bid": 14715.0,
    "closing_date": "2026-12-02T16:42:00",
    "city": "ROSWELL",
    "state": "NM",
@@ -31,17 +130,31 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "2005 John Deere UTV",
-   "current_bid": 3755.0,
-   "closing_date": "2026-12-01T10:02:00",
-   "city": "Winthrop",
+   "lot_name": "2009 Ford Escape Hybrid",
+   "current_bid": 1501.0,
+   "closing_date": "2026-12-02T11:26:00",
+   "city": "TACOMA",
    "state": "WA",
-   "sale_number": "41QSCI27091",
-   "lot_number": 3,
-   "auction_id": 384274,
-   "category": "170",
+   "sale_number": "41QSCI27092",
+   "lot_number": 15,
+   "auction_id": 384626,
+   "category": "300",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 41QSCI27091 lot 3",
+   "gsa_search_hint": "Search GSA Auctions for sale 41QSCI27092 lot 15",
+   "reason": "no usable public resale reference found"
+  },
+  {
+   "lot_name": "2008 Freightliner M916A3 Truck Tractor",
+   "current_bid": 37585.0,
+   "closing_date": "2026-12-04T11:50:00",
+   "city": "Herlong",
+   "state": "CA",
+   "sale_number": "31QSCI27093",
+   "lot_number": 6,
+   "auction_id": 384217,
+   "category": "300",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27093 lot 6",
    "reason": "no usable public resale reference found"
   },
   {
@@ -59,50 +172,22 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "2020 Chevrolet Silverado",
-   "current_bid": 15510.0,
-   "closing_date": "2026-12-04T17:04:00",
-   "city": "ASHEVILLE",
-   "state": "NC",
+   "lot_name": "2016 Dodge Ram",
+   "current_bid": 4110.0,
+   "closing_date": "2026-12-04T14:31:00",
+   "city": "Stoneville",
+   "state": "MS",
    "sale_number": "11QSCI27059",
-   "lot_number": 21,
-   "auction_id": 384502,
+   "lot_number": 2,
+   "auction_id": 384484,
    "category": "300",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 21",
-   "reason": "no usable public resale reference found"
-  },
-  {
-   "lot_name": "2008 Freightliner M916A3 Truck Tractor",
-   "current_bid": 37085.0,
-   "closing_date": "2026-12-04T11:50:00",
-   "city": "Herlong",
-   "state": "CA",
-   "sale_number": "31QSCI27093",
-   "lot_number": 6,
-   "auction_id": 384217,
-   "category": "300",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27093 lot 6",
-   "reason": "no usable public resale reference found"
-  },
-  {
-   "lot_name": "2023 Chevrolet Trail Boss Crewcab",
-   "current_bid": 20009.0,
-   "closing_date": "2026-12-08T10:14:00",
-   "city": "Tucson",
-   "state": "AZ",
-   "sale_number": "41QSCI27062",
-   "lot_number": 7,
-   "auction_id": 383924,
-   "category": "300",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 41QSCI27062 lot 7",
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 2",
    "reason": "no usable public resale reference found"
   },
   {
    "lot_name": "2020 Ford F150",
-   "current_bid": 14260.0,
+   "current_bid": 15010.0,
    "closing_date": "2026-12-04T14:31:00",
    "city": "ASHEVILLE",
    "state": "NC",
@@ -115,31 +200,17 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "2019 Kia Nero",
-   "current_bid": 6505.0,
-   "closing_date": "2026-12-04T14:32:00",
-   "city": "Athens",
-   "state": "GA",
+   "lot_name": "2020 Ram 1500",
+   "current_bid": 12110.0,
+   "closing_date": "2026-12-04T17:14:00",
+   "city": "ASHEVILLE",
+   "state": "NC",
    "sale_number": "11QSCI27059",
-   "lot_number": 47,
-   "auction_id": 384527,
+   "lot_number": 22,
+   "auction_id": 384503,
    "category": "300",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 47",
-   "reason": "no usable public resale reference found"
-  },
-  {
-   "lot_name": "2016 Dodge Ram",
-   "current_bid": 4010.0,
-   "closing_date": "2026-12-04T14:31:00",
-   "city": "Stoneville",
-   "state": "MS",
-   "sale_number": "11QSCI27059",
-   "lot_number": 2,
-   "auction_id": 384484,
-   "category": "300",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 2",
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27059 lot 22",
    "reason": "no usable public resale reference found"
   }
  ]

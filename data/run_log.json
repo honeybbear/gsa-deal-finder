@@ -1,10 +1,12 @@
 {
- "run_started_utc": "2026-12-01T02:22:14.646253+00:00",
+ "run_started_utc": "2026-12-02T02:48:27.191131+00:00",
  "gsa_source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/trending-auctions",
  "steps": [
-  "fetched 10 trending lots, 21 categories"
+  "fetched 10 trending lots, 21 categories",
+  "2020 Chevrolet Silverado: bid $15530.0 + $750 = $16280 vs ref $10456 (medium) -> pass",
+  "2023 Chevrolet Trail Boss Crewcab: bid $26110.0 + $750 = $26860 vs ref $18528 (medium) -> pass"
  ],
  "errors": [],
- "run_finished_utc": "2026-12-01T02:23:02.992021+00:00",
+ "run_finished_utc": "2026-12-02T02:49:17.357080+00:00",
  "deals_found": 0
 }
