@@ -1,112 +1,112 @@
 {
- "fetched_utc": "2026-12-02T02:48:27.191131+00:00",
+ "fetched_utc": "2026-12-12T09:41:45.345786+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
    "name": "Agricultural Equipment and Supplies",
    "code": "10",
-   "total": 5
+   "total": 3
   },
   {
    "name": "Aircraft and Aircraft Parts",
    "code": "20",
-   "total": 10
+   "total": 11
   },
   {
    "name": "Artifacts, Jewelry and Exotic Collectibles",
    "code": "130",
-   "total": 0
+   "total": 37
   },
   {
    "name": "Boats and Marine Equipment",
    "code": "40",
-   "total": 3
+   "total": 19
   },
   {
    "name": "Communication Equipment",
    "code": "50",
-   "total": 23
+   "total": 34
   },
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 61
+   "total": 54
   },
   {
    "name": "Construction Equipment",
    "code": "70",
-   "total": 7
+   "total": 12
   },
   {
    "name": "Electrical and Electronic Equipment and Components",
    "code": "80",
-   "total": 32
+   "total": 15
   },
   {
    "name": "Fire Trucks and Fire Fighting Equipment",
    "code": "90",
-   "total": 5
+   "total": 6
   },
   {
    "name": "Furniture",
    "code": "100",
-   "total": 76
+   "total": 51
   },
   {
    "name": "Hand Tools & Shop Equipment",
    "code": "105",
-   "total": 13
+   "total": 18
   },
   {
    "name": "Household/Personal",
    "code": "110",
-   "total": 36
+   "total": 18
   },
   {
    "name": "Industrial Machinery",
    "code": "120",
-   "total": 25
+   "total": 21
   },
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 35
+   "total": 27
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
    "code": "150",
-   "total": 163
+   "total": 220
   },
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 69
+   "total": 63
   },
   {
    "name": "Motorcycles & Bicycles",
    "code": "170",
-   "total": 16
+   "total": 7
   },
   {
    "name": "Office Equipment and Supplies",
    "code": "180",
-   "total": 11
+   "total": 18
   },
   {
    "name": "Photographic Equipment",
    "code": "190",
-   "total": 7
+   "total": 5
   },
   {
    "name": "Trailers, Tractors and Manufactured Housing",
    "code": "200",
-   "total": 18
+   "total": 21
   },
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 97
+   "total": 93
   }
  ],
- "total_lots": 712
+ "total_lots": 753
 }
