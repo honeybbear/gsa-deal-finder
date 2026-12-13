@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-12T09:41:45.345786+00:00",
+ "fetched_utc": "2026-12-13T21:48:32.704537+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
@@ -105,8 +105,8 @@
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 93
+   "total": 92
   }
  ],
- "total_lots": 753
+ "total_lots": 752
 }

@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-12T09:41:45.345786+00:00",
+ "generated_utc": "2026-12-13T21:48:32.704537+00:00",
  "evaluated": [],
  "skipped": [
   {
    "lot_name": "TORO WORKMAN 4300D",
-   "current_bid": 1571.0,
+   "current_bid": 2310.0,
    "closing_date": "2026-12-16T13:31:00",
    "city": "Lebanon",
    "state": "KY",
@@ -18,7 +18,7 @@
   },
   {
    "lot_name": "1986 Chevrolet Custom Deluxe K30 4x4 Crew Cab Pickup Truck",
-   "current_bid": 12025.0,
+   "current_bid": 15520.0,
    "closing_date": "2026-12-16T12:31:00",
    "city": "Akron",
    "state": "CO",
@@ -42,6 +42,20 @@
    "category": "200",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
    "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27073 lot 27",
+   "reason": "no specific model identifier in lot name; resale reference not possible"
+  },
+  {
+   "lot_name": "Bobcat T770 Compact Track Loader",
+   "current_bid": 22585.0,
+   "closing_date": "2026-12-14T18:59:00",
+   "city": "Leavenworth",
+   "state": "KS",
+   "sale_number": "31QSCI27110",
+   "lot_number": 42,
+   "auction_id": 385534,
+   "category": "70",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27110 lot 42",
    "reason": "no specific model identifier in lot name; resale reference not possible"
   },
   {
@@ -73,20 +87,6 @@
    "reason": "no specific model identifier in lot name; resale reference not possible"
   },
   {
-   "lot_name": "Bobcat T770 Compact Track Loader",
-   "current_bid": 17525.0,
-   "closing_date": "2026-12-14T18:59:00",
-   "city": "Leavenworth",
-   "state": "KS",
-   "sale_number": "31QSCI27110",
-   "lot_number": 42,
-   "auction_id": 385534,
-   "category": "70",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27110 lot 42",
-   "reason": "no specific model identifier in lot name; resale reference not possible"
-  },
-  {
    "lot_name": "ROLEX OYSTER WATCH",
    "current_bid": 9035.0,
    "closing_date": "2026-12-14T16:50:00",
@@ -101,18 +101,18 @@
    "reason": "no specific model identifier in lot name; resale reference not possible"
   },
   {
-   "lot_name": "Dell and HP Lot",
-   "current_bid": 16111.0,
-   "closing_date": "2026-12-14T16:00:00",
-   "city": "AURORA",
-   "state": "CO",
-   "sale_number": "31QSCI27110",
-   "lot_number": 2,
-   "auction_id": 385157,
-   "category": "60",
+   "lot_name": "INTERNATIONAL 4800",
+   "current_bid": 4020.0,
+   "closing_date": "2026-12-19T17:03:00",
+   "city": "ZANESVILLE",
+   "state": "OH",
+   "sale_number": "11QSCI27083",
+   "lot_number": 36,
+   "auction_id": 385747,
+   "category": "300",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27110 lot 2",
-   "reason": "no specific model identifier in lot name; resale reference not possible"
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27083 lot 36",
+   "reason": "no usable public resale reference found"
   },
   {
    "lot_name": "ROLEX OYSTER WATCH",
@@ -129,17 +129,17 @@
    "reason": "no specific model identifier in lot name; resale reference not possible"
   },
   {
-   "lot_name": "John Deere Tractor",
-   "current_bid": 3687.0,
-   "closing_date": "2026-12-14T14:28:00",
-   "city": "Fort Mitchell",
-   "state": "AL",
-   "sale_number": "11QSCI27073",
-   "lot_number": 26,
-   "auction_id": 384796,
-   "category": "200",
+   "lot_name": "Dell and HP Lot",
+   "current_bid": 16111.0,
+   "closing_date": "2026-12-14T16:00:00",
+   "city": "AURORA",
+   "state": "CO",
+   "sale_number": "31QSCI27110",
+   "lot_number": 2,
+   "auction_id": 385157,
+   "category": "60",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27073 lot 26",
+   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27110 lot 2",
    "reason": "no specific model identifier in lot name; resale reference not possible"
   }
  ]
