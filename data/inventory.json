@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T13:18:09.648938+00:00",
+ "fetched_utc": "2026-12-17T22:11:06.614469+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Aircraft and Aircraft Parts",
    "code": "20",
-   "total": 22
+   "total": 20
   },
   {
    "name": "Artifacts, Jewelry and Exotic Collectibles",
@@ -20,22 +20,22 @@
   {
    "name": "Boats and Marine Equipment",
    "code": "40",
-   "total": 7
+   "total": 6
   },
   {
    "name": "Communication Equipment",
    "code": "50",
-   "total": 13
+   "total": 12
   },
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 125
+   "total": 113
   },
   {
    "name": "Construction Equipment",
    "code": "70",
-   "total": 9
+   "total": 7
   },
   {
    "name": "Electrical and Electronic Equipment and Components",
@@ -45,42 +45,42 @@
   {
    "name": "Fire Trucks and Fire Fighting Equipment",
    "code": "90",
-   "total": 4
+   "total": 3
   },
   {
    "name": "Furniture",
    "code": "100",
-   "total": 51
+   "total": 44
   },
   {
    "name": "Hand Tools & Shop Equipment",
    "code": "105",
-   "total": 8
+   "total": 5
   },
   {
    "name": "Household/Personal",
    "code": "110",
-   "total": 44
+   "total": 43
   },
   {
    "name": "Industrial Machinery",
    "code": "120",
-   "total": 22
+   "total": 21
   },
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 25
+   "total": 23
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
    "code": "150",
-   "total": 226
+   "total": 209
   },
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 76
+   "total": 72
   },
   {
    "name": "Motorcycles & Bicycles",
@@ -105,8 +105,8 @@
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 88
+   "total": 77
   }
  ],
- "total_lots": 806
+ "total_lots": 741
 }
