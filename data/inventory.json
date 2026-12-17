@@ -1,51 +1,51 @@
 {
- "fetched_utc": "2026-12-13T21:48:32.704537+00:00",
+ "fetched_utc": "2026-12-17T13:18:09.648938+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
    "name": "Agricultural Equipment and Supplies",
    "code": "10",
-   "total": 3
+   "total": 2
   },
   {
    "name": "Aircraft and Aircraft Parts",
    "code": "20",
-   "total": 11
+   "total": 22
   },
   {
    "name": "Artifacts, Jewelry and Exotic Collectibles",
    "code": "130",
-   "total": 37
+   "total": 0
   },
   {
    "name": "Boats and Marine Equipment",
    "code": "40",
-   "total": 19
+   "total": 7
   },
   {
    "name": "Communication Equipment",
    "code": "50",
-   "total": 34
+   "total": 13
   },
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 54
+   "total": 125
   },
   {
    "name": "Construction Equipment",
    "code": "70",
-   "total": 12
+   "total": 9
   },
   {
    "name": "Electrical and Electronic Equipment and Components",
    "code": "80",
-   "total": 15
+   "total": 7
   },
   {
    "name": "Fire Trucks and Fire Fighting Equipment",
    "code": "90",
-   "total": 6
+   "total": 4
   },
   {
    "name": "Furniture",
@@ -55,58 +55,58 @@
   {
    "name": "Hand Tools & Shop Equipment",
    "code": "105",
-   "total": 18
+   "total": 8
   },
   {
    "name": "Household/Personal",
    "code": "110",
-   "total": 18
+   "total": 44
   },
   {
    "name": "Industrial Machinery",
    "code": "120",
-   "total": 21
+   "total": 22
   },
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 27
+   "total": 25
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
    "code": "150",
-   "total": 220
+   "total": 226
   },
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 63
+   "total": 76
   },
   {
    "name": "Motorcycles & Bicycles",
    "code": "170",
-   "total": 7
+   "total": 5
   },
   {
    "name": "Office Equipment and Supplies",
    "code": "180",
-   "total": 18
+   "total": 37
   },
   {
    "name": "Photographic Equipment",
    "code": "190",
-   "total": 5
+   "total": 11
   },
   {
    "name": "Trailers, Tractors and Manufactured Housing",
    "code": "200",
-   "total": 21
+   "total": 24
   },
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 92
+   "total": 88
   }
  ],
- "total_lots": 752
+ "total_lots": 806
 }
