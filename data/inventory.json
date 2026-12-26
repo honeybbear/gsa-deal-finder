@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T06:15:54.049555+00:00",
+ "fetched_utc": "2026-12-26T06:03:23.299879+00:00",
  "source": "https://www.ppms.gov/gw/auction/ppms/api/v1/auctions/categoryCounts",
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Aircraft and Aircraft Parts",
    "code": "20",
-   "total": 5
+   "total": 1
   },
   {
    "name": "Artifacts, Jewelry and Exotic Collectibles",
@@ -30,7 +30,7 @@
   {
    "name": "Computer Equipment and Accessories",
    "code": "60",
-   "total": 94
+   "total": 84
   },
   {
    "name": "Construction Equipment",
@@ -50,7 +50,7 @@
   {
    "name": "Furniture",
    "code": "100",
-   "total": 19
+   "total": 18
   },
   {
    "name": "Hand Tools & Shop Equipment",
@@ -70,7 +70,7 @@
   {
    "name": "Lab Equipment",
    "code": "140",
-   "total": 13
+   "total": 10
   },
   {
    "name": "Medical, Dental, and Veterinary Equipment and Supplies",
@@ -80,7 +80,7 @@
   {
    "name": "Miscellaneous",
    "code": "160",
-   "total": 52
+   "total": 48
   },
   {
    "name": "Motorcycles & Bicycles",
@@ -95,7 +95,7 @@
   {
    "name": "Photographic Equipment",
    "code": "190",
-   "total": 15
+   "total": 10
   },
   {
    "name": "Trailers, Tractors and Manufactured Housing",
@@ -105,8 +105,8 @@
   {
    "name": "Vehicles",
    "code": "300",
-   "total": 80
+   "total": 79
   }
  ],
- "total_lots": 425
+ "total_lots": 397
 }

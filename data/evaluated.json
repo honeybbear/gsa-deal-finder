@@ -1,10 +1,24 @@
 {
- "generated_utc": "2026-12-24T06:15:54.049555+00:00",
+ "generated_utc": "2026-12-26T06:03:23.299879+00:00",
  "evaluated": [],
  "skipped": [
   {
+   "lot_name": "2001 Dodge RAM 2500 Pickup 2 Door Truck",
+   "current_bid": 8091.0,
+   "closing_date": "2026-12-28T15:01:00",
+   "city": "Saint Ignatius",
+   "state": "MT",
+   "sale_number": "31QSCI27123",
+   "lot_number": 26,
+   "auction_id": 386606,
+   "category": "300",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27123 lot 26",
+   "reason": "no usable public resale reference found"
+  },
+  {
    "lot_name": "2018 Ram 2500",
-   "current_bid": 15300.0,
+   "current_bid": 16100.0,
    "closing_date": "2026-12-28T15:27:00",
    "city": "SAUCIER",
    "state": "MS",
@@ -18,7 +32,7 @@
   },
   {
    "lot_name": "1986 Chevrolet Custom Deluxe K30 4x4 Crew Cab Pickup Truck",
-   "current_bid": 12000.0,
+   "current_bid": 13525.0,
    "closing_date": "2026-12-28T14:57:00",
    "city": "Akron",
    "state": "CO",
@@ -31,17 +45,31 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "2001 Dodge RAM 2500 Pickup 2 Door Truck",
-   "current_bid": 6525.0,
-   "closing_date": "2026-12-28T15:01:00",
-   "city": "Saint Ignatius",
-   "state": "MT",
-   "sale_number": "31QSCI27123",
-   "lot_number": 26,
-   "auction_id": 386606,
+   "lot_name": "DODGE M37 Truck",
+   "current_bid": 4847.0,
+   "closing_date": "2026-12-28T16:29:00",
+   "city": "Woodland",
+   "state": "PA",
+   "sale_number": "11QSCI27086",
+   "lot_number": 21,
+   "auction_id": 386683,
    "category": "300",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27123 lot 26",
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27086 lot 21",
+   "reason": "no specific model identifier in lot name; resale reference not possible"
+  },
+  {
+   "lot_name": "2009 John Deere 310J Backhoe",
+   "current_bid": 16500.0,
+   "closing_date": "2026-12-28T12:49:00",
+   "city": "MONTEVALLO",
+   "state": "AL",
+   "sale_number": "11QSCI27094",
+   "lot_number": 15,
+   "auction_id": 386742,
+   "category": "70",
+   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27094 lot 15",
    "reason": "no usable public resale reference found"
   },
   {
@@ -59,36 +87,8 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "2009 John Deere 310J Backhoe",
-   "current_bid": 14600.0,
-   "closing_date": "2026-12-28T12:49:00",
-   "city": "MONTEVALLO",
-   "state": "AL",
-   "sale_number": "11QSCI27094",
-   "lot_number": 15,
-   "auction_id": 386742,
-   "category": "70",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27094 lot 15",
-   "reason": "no usable public resale reference found"
-  },
-  {
-   "lot_name": "DODGE M37 Truck",
-   "current_bid": 4400.0,
-   "closing_date": "2026-12-28T16:29:00",
-   "city": "Woodland",
-   "state": "PA",
-   "sale_number": "11QSCI27086",
-   "lot_number": 21,
-   "auction_id": 386683,
-   "category": "300",
-   "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27086 lot 21",
-   "reason": "no specific model identifier in lot name; resale reference not possible"
-  },
-  {
    "lot_name": "2019 Ford F-350",
-   "current_bid": 25700.0,
+   "current_bid": 26387.0,
    "closing_date": "2026-12-28T15:37:00",
    "city": "SAUCIER",
    "state": "MS",
@@ -102,7 +102,7 @@
   },
   {
    "lot_name": "2016 Dodge Charger 4dr Sdn SE AWD",
-   "current_bid": 6100.0,
+   "current_bid": 6599.0,
    "closing_date": "2026-12-28T16:08:00",
    "city": "University Park",
    "state": "PA",
@@ -115,32 +115,32 @@
    "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "Boat, Motor, and Trailer",
-   "current_bid": 600.0,
-   "closing_date": "2026-12-28T15:11:00",
-   "city": "San Angelo",
-   "state": "TX",
-   "sale_number": "31QSCI27112",
-   "lot_number": 3,
-   "auction_id": 385948,
-   "category": "200",
+   "lot_name": "2006 Lund Boat",
+   "current_bid": 8000.0,
+   "closing_date": "2026-12-28T17:55:00",
+   "city": "Gaylord",
+   "state": "MI",
+   "sale_number": "11QSCI27086",
+   "lot_number": 32,
+   "auction_id": 386697,
+   "category": "40",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27112 lot 3",
-   "reason": "no specific model identifier in lot name; resale reference not possible"
+   "gsa_search_hint": "Search GSA Auctions for sale 11QSCI27086 lot 32",
+   "reason": "no usable public resale reference found"
   },
   {
-   "lot_name": "Penta 5710 Vertical Mix Feed Mixer",
-   "current_bid": 3510.0,
-   "closing_date": "2026-12-31T10:01:00",
-   "city": "Tumwater",
-   "state": "WA",
-   "sale_number": "41QSCI27127",
-   "lot_number": 2,
-   "auction_id": 386539,
+   "lot_name": "1996 Caterpillar D6R Dozer",
+   "current_bid": 36682.0,
+   "closing_date": "2026-12-28T16:01:00",
+   "city": "Provo",
+   "state": "UT",
+   "sale_number": "31QSCI27128",
+   "lot_number": 4,
+   "auction_id": 386520,
    "category": "200",
    "gsa_search_url": "https://www.gsaauctions.gov/auctions/search?status=active",
-   "gsa_search_hint": "Search GSA Auctions for sale 41QSCI27127 lot 2",
-   "reason": "no specific model identifier in lot name; resale reference not possible"
+   "gsa_search_hint": "Search GSA Auctions for sale 31QSCI27128 lot 4",
+   "reason": "no usable public resale reference found"
   }
  ]
 }
